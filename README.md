@@ -1,4 +1,5 @@
 ![Bahia Performance Hub — Ana Rodrigues Data Intelligence Lab. Projeto independente de Sports Analytics.](./bahia-hero.svg)
+[![Explore o dashboard](https://img.shields.io/badge/EXPLORAR_DASHBOARD-Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)](https://app.powerbi.com/view?r=eyJrIjoiNTJlNDUwZmQtZTIwNC00MjQwLWI5YjUtYWYzYWI2MTYzZWNjIiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
 
 **Do movimento à inteligência de jogo.**
 
