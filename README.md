@@ -10,7 +10,7 @@ Microsoft Certified: Power BI Data Analyst Associate (PL-300) · Salvador, Bahia
 
 ## Dashboard em ação
 
-[![Bahia Performance Hub — Dashboard interativo](./bahia-performance-hub.png)](https://app.powerbi.com/view?r=eyJrIjoiNTJlNDUwZmQtZTIwNC00MjQwLWI5YjUtYWYzYWI2MTYzZWNjIiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
+[![Bahia Performance Hub — Dashboard interativo](./bahia-performance-hub.jpg)](https://app.powerbi.com/view?r=eyJrIjoiNTJlNDUwZmQtZTIwNC00MjQwLWI5YjUtYWYzYWI2MTYzZWNjIiwidCI6Ijk0YjVlZDk2LTA3NWItNDkxYi1iYTYyLWVjODMyMTQzY2Y0MiJ9)
 
 *Clique na imagem para acessar a experiência interativa.*
 
